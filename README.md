@@ -15,7 +15,7 @@ $ mission → Break systems • Understand deeply • Secure properly
 
 # 💀 Adwaith S (0xW41th)
 
-*Offensive Security • CVE Research • Malware Analysis • CTF*
+*Offensive Security • Bug Hunting • CVE Research • Malware Analysis • CTF*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adwaith-sec/)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://0xw41th.medium.com/)
