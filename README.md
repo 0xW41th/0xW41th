@@ -49,7 +49,7 @@ I test real systems, document the attack chain, and report it under **responsibl
 |---|---|
 | **Role** | Offensive security researcher |
 | **Focus** | Web application security, network security, vulnerability assessment |
-| **Disclosures** | 1 CVE published with MITRE; reports to CERT-In, NCIIPC and NASA |
+| **Disclosures** | 1 CVE published with MITRE; reports to CERT-In, NCIIPC, US EPA and NASA |
 | **Writing** | 9 write-ups on InfoSec Write-ups, System Weakness and Medium |
 | **Credentials** | 14, including EC-Council CEH, RedTeam ADCD and Google Cybersecurity |
 | **Training** | RedTeam Hacker Academy, TryHackMe, HackerOne, Bugcrowd |
