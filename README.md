@@ -6,7 +6,7 @@
 
 ```bash
 $ whoami  → 0xW41th
-$ role    → Offensive Security Researcher | Bug Hunter | Red Team | CTF Player
+$ role    → Offensive Security Researcher | Bug Hunter | Red Teamer
 $ base    → Alappuzha, Kerala, India
 $ mission → Break systems • Understand deeply • Secure properly
 ```
