@@ -197,7 +197,6 @@ I test real systems, document the attack chain, and report it under **responsibl
 | 💉 **SQLmap** | SQL injection | 🩺 **Nikto** | Web server scanning |
 | 🛡️ **Snort** | Intrusion detection | 📊 **Splunk** | SIEM & log analysis |
 
-*Add or remove tools to match your actual workflow.
 
 </div>
 
