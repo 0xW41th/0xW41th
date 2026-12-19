@@ -89,7 +89,7 @@ I test real systems, document the attack chain, and report it under **responsibl
 |:---:|---|---|---|
 | — | Router session reuse → root RCE | Session / RCE | CVE-2025-65883 published |
 | — | SQL injection → full server takeover (Public Sector)| SQLi / RCE | Reported to CERT-In; closed |
-| — | Unauthenticated IDOR on a (NASA system) | IDOR | Reported at P3; VDP recognition |
+| — | Broken Access Control on a (NASA system) | Broken Access Control | Reported at P3; VDP recognition |
 | — | Time-based SQL injection (government ministry) | SQLi | Reported to NCIIPC; closed |
 | — | Misconfigurations in web app (Kochi Metro Rail Limited) | Misconfig | Reported to CERT-In; closed |
 | — | E-commerce price logic & IDORs | Logic / IDOR | Validated; closed |
