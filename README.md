@@ -192,9 +192,9 @@ I test real systems, document the attack chain, and report it under **responsibl
 
 | Tool | Purpose | Tool | Purpose |
 |:---|:---|:---|:---|
-| 🕸️ **Burp Suite** | Web proxy & testing | 🔎 **Nmap** | Network scanning |
-| 🦈 **Wireshark** | Packet analysis | 💣 **Metasploit** | Exploitation framework |
-| 💉 **SQLmap** | SQL injection | 🩺 **Nikto** | Web server scanning |
+| 🕸️ **Burp Suite** | Web proxy & testing | 🔎 **Waybackurls** |	URL discovery |
+| 🦈 **Wireshark** | Packet analysis | 🧷 **Gospider** | crawling |
+| 🎯 **ffuf** | endpoint discovery | 🌐 **httpx** | HTTP probing & recon |
 | 🛡️ **Snort** | Intrusion detection | 📊 **Splunk** | SIEM & log analysis |
 
 
