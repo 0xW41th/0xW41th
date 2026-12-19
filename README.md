@@ -195,7 +195,6 @@ I test real systems, document the attack chain, and report it under **responsibl
 | 🦈 **Wireshark** | Packet analysis | 💣 **Metasploit** | Exploitation framework |
 | 💉 **SQLmap** | SQL injection | 🩺 **Nikto** | Web server scanning |
 | 🛡️ **Snort** | Intrusion detection | 📊 **Splunk** | SIEM & log analysis |
-| 📱 **ADB** | Android debugging | 🧬 **Jadx / Frida** | Android analysis* |
 
 *Add or remove tools to match your actual workflow.
 
