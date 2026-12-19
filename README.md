@@ -39,8 +39,7 @@ I test real systems, document the attack chain, and report it under **responsibl
 |---|---|
 | CVE discovery & responsible disclosure | Bug bounty hunting 🏆 |
 | Web application & network security | Advanced web exploitation |
-| Android malware analysis 📱 | Red team methodologies |
-| CTF challenges & red-team labs 🎯 | Wireless & Bluetooth attacks 📡 |
+| CTF challenges & red-team labs 🎯 | Red team methodologies |
 
 ---
 
