@@ -5,7 +5,6 @@
     </clipPath>
   </defs>
 
-  <!-- avatar : replace href with your raw GitHub image URL -->
   <image href="https://raw.githubusercontent.com/0xW41th/0xW41th/main/assets/me2.png" x="40" y="20" width="260" height="260" clip-path="url(#circleClip)" preserveAspectRatio="xMidYMid slice"/>
 
   <circle cx="170" cy="150" r="130" fill="none" stroke="#FF0000" stroke-width="2" stroke-opacity="0.6"/>
