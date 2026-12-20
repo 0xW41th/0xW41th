@@ -32,7 +32,7 @@ $ mission → Break systems • Understand deeply • Secure properly
 
 ## 👋 About Me
 
-Hi, I'm **Adwaith (0xW41th)** 👋, an **offensive security researcher** from Kerala, India.
+Hi, I'm **Adwaith (0xW41th)**, an **offensive security researcher** from Kerala, India.
 I test real systems, document the attack chain, and report it under **responsible disclosure**.
 
 | 🔴 Focus Area | 🧪 Current Work |
